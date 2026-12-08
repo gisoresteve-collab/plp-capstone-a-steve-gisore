@@ -94,7 +94,7 @@ The analysis identified the following findings:
 | SQL execution script | `src/04_run_sql_analysis.py` |
 | Sales and inventory comparison | `src/05_sales_inventory_comparison.py` |
 | Python analysis notebook | `notebooks/retail_sales_inventory_analysis.ipynb` |
-
+| Rendered HTML notebook preview | `reports/retail_sales_inventory_analysis.html` |
 ## Reproducing the Analysis
 
 Run the scripts from the project root directory.
