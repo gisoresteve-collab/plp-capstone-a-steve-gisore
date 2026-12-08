@@ -84,43 +84,49 @@ The analysis identified the following findings:
 | Deliverable | Location |
 |---|---|
 | Project brief | `reports/project_brief.md` |
-| Executive summary | `reports/executive_summary.md` |
+| Executive summary (PDF) | `reports/executive_summary.pdf` |
+| Executive summary (Markdown) | `reports/executive_summary.md` |
 | Power BI dashboard | `reports/retail_sales_inventory_dashboard.pbix` |
 | Excel stakeholder summary | `reports/retail_stakeholder_summary.xlsx` |
+| | Presentation slides | `reports/Capstone_6A_10_Minute_Presentation.pptx` |
+| Rendered HTML analysis report | `reports/retail_sales_inventory_analysis.html` |
 | Data documentation | `data/README.md` |
-| Data cleaning script | `src/02_clean_data.py` |
+| Cleaning module | `src/cleaning.py` |
+| Cleaning script | `src/02_clean_data.py` |
+| Cleaning notebook | `notebooks/01_cleaning.ipynb` |
+| Exploratory data analysis notebook | `notebooks/02_eda.ipynb` |
+| Statistical and business analysis notebook | `notebooks/03_analysis.ipynb` |
 | SQLite loading script | `src/03_load_sqlite.py` |
-| SQL analysis queries | `sql/analysis_queries.sql` |
+| SQL analysis queries | `sql/queries.sql` |
 | SQL execution script | `src/04_run_sql_analysis.py` |
-| Sales and inventory comparison | `src/05_sales_inventory_comparison.py` |
-| Python analysis notebook | `notebooks/retail_sales_inventory_analysis.ipynb` |
-| Rendered HTML notebook preview | `reports/retail_sales_inventory_analysis.html` |
+| Sales and inventory comparison | `src/05_sales_inventory_comparison.py` |   
+
+                                                                              
 ## Reproducing the Analysis
 
 Run all commands from the project root directory.
 
 Install the required Python packages:
 
-```bash
-python -m pip install -r requirements.txt
-```
+    python -m pip install -r requirements.txt
 
-Run the processing and analysis scripts in this order:
+Execute the notebooks in sequence:
 
-```bash
-python src/02_clean_data.py
-python src/03_load_sqlite.py
-python src/04_run_sql_analysis.py
-python src/05_sales_inventory_comparison.py
-```
+    python -m jupyter nbconvert --to notebook --execute --inplace ./notebooks/01_cleaning.ipynb
+    python -m jupyter nbconvert --to notebook --execute --inplace ./notebooks/02_eda.ipynb
+    python -m jupyter nbconvert --to notebook --execute --inplace ./notebooks/03_analysis.ipynb
 
-Open the Jupyter Notebook:
+To run the supporting SQLite and SQL workflow after cleaning:
 
-```bash
-jupyter notebook notebooks/retail_sales_inventory_analysis.ipynb
-```
+    python src/03_load_sqlite.py
+    python src/04_run_sql_analysis.py
+    python src/05_sales_inventory_comparison.py
 
-Alternatively, open `reports/retail_sales_inventory_analysis.html` in a web browser to view the rendered notebook.
+The notebooks contain the cleaning, exploratory analysis, statistical analysis and business findings. The supporting scripts provide the database and SQL analysis workflow.
+
+The rendered HTML report is available at:
+
+    reports/retail_sales_inventory_analysis.html
 
 ## Important Limitations
 
