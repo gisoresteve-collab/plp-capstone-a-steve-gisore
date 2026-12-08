@@ -97,15 +97,15 @@ The analysis identified the following findings:
 | Rendered HTML notebook preview | `reports/retail_sales_inventory_analysis.html` |
 ## Reproducing the Analysis
 
-Run the scripts from the project root directory.
+Run all commands from the project root directory.
 
 Install the required Python packages:
 
 ```bash
-python -m pip install pandas numpy matplotlib seaborn scipy openpyxl
+python -m pip install -r requirements.txt
 ```
 
-Run the main processing and analysis scripts in this order:
+Run the processing and analysis scripts in this order:
 
 ```bash
 python src/02_clean_data.py
@@ -114,7 +114,13 @@ python src/04_run_sql_analysis.py
 python src/05_sales_inventory_comparison.py
 ```
 
-The Jupyter Notebook provides the detailed exploratory analysis, visualisations, KPI calculations and statistical analysis.
+Open the Jupyter Notebook:
+
+```bash
+jupyter notebook notebooks/retail_sales_inventory_analysis.ipynb
+```
+
+Alternatively, open `reports/retail_sales_inventory_analysis.html` in a web browser to view the rendered notebook.
 
 ## Important Limitations
 
