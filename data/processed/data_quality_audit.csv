@@ -1,0 +1,63 @@
+Dataset,Dimension,Check,Affected_Records,Finding
+Sales,Uniqueness,Exact duplicate rows,0,Exact duplicate rows identified.
+Sales,Completeness,Missing values: Transaction Date,0,Missing values preserved and documented.
+Sales,Completeness,Missing values: Sales Type,0,Missing values preserved and documented.
+Sales,Completeness,Missing values: Is Return,0,Missing values preserved and documented.
+Sales,Completeness,Missing values: Reason of Return,125751,Missing values preserved and documented.
+Sales,Completeness,Missing values: Supplier,0,Missing values preserved and documented.
+Sales,Completeness,Missing values: Product No,0,Missing values preserved and documented.
+Sales,Completeness,Missing values: Product Description,0,Missing values preserved and documented.
+Sales,Completeness,Missing values: Product Division,0,Missing values preserved and documented.
+Sales,Completeness,Missing values: Product Category,0,Missing values preserved and documented.
+Sales,Completeness,Missing values: Product Subcategory,0,Missing values preserved and documented.
+Sales,Completeness,Missing values: Product Segment,0,Missing values preserved and documented.
+Sales,Completeness,Missing values: Store,0,Missing values preserved and documented.
+Sales,Completeness,Missing values: Sales Channel,0,Missing values preserved and documented.
+Sales,Completeness,Missing values: Qty Sold,0,Missing values preserved and documented.
+Sales,Completeness,Missing values: Sales Amount,0,Missing values preserved and documented.
+Sales,Completeness,Missing values: Cogs,0,Missing values preserved and documented.
+Sales,Completeness,Missing values: Number of Transactions,0,Missing values preserved and documented.
+Sales,Consistency,Leading/trailing whitespace in text fields,0,Text fields checked for accidental surrounding whitespace.
+Sales,Validity,Invalid transaction dates,0,Transaction dates must be valid calendar dates.
+Sales,Validity,Numeric conversion: Is Return,0,Values must be interpretable as numeric.
+Sales,Validity,Numeric conversion: Qty Sold,0,Values must be interpretable as numeric.
+Sales,Validity,Numeric conversion: Sales Amount,0,Values must be interpretable as numeric.
+Sales,Validity,Numeric conversion: Cogs,0,Values must be interpretable as numeric.
+Sales,Validity,Numeric conversion: Number of Transactions,0,Values must be interpretable as numeric.
+Sales,Validity,Is Return must be 0 or 1,0,Only 0 and 1 are accepted.
+Sales,Accuracy,Negative values on return records,7491,Negative return values are preserved as recorded.
+Sales,Validity,Negative values on non-return records,0,Flagged for review; no automatic deletion.
+Sales,Timeliness,Transaction date coverage,0,Reporting period: 2025-06-01 to 2026-04-24.
+Inventory,Uniqueness,Exact duplicate rows,0,Exact duplicate rows identified.
+Inventory,Completeness,Missing values: Start Date,0,Missing values preserved and documented.
+Inventory,Completeness,Missing values: End Date,0,Missing values preserved and documented.
+Inventory,Completeness,Missing values: Stock Status,0,Missing values preserved and documented.
+Inventory,Completeness,Missing values: Supplier,0,Missing values preserved and documented.
+Inventory,Completeness,Missing values: Product No,0,Missing values preserved and documented.
+Inventory,Completeness,Missing values: Product Description,0,Missing values preserved and documented.
+Inventory,Completeness,Missing values: Product Division,0,Missing values preserved and documented.
+Inventory,Completeness,Missing values: Product Category,0,Missing values preserved and documented.
+Inventory,Completeness,Missing values: Product Subcategory,0,Missing values preserved and documented.
+Inventory,Completeness,Missing values: Product Segment,0,Missing values preserved and documented.
+Inventory,Completeness,Missing values: Store,0,Missing values preserved and documented.
+Inventory,Completeness,Missing values: Store Type,0,Missing values preserved and documented.
+Inventory,Completeness,Missing values: Sales Channel,0,Missing values preserved and documented.
+Inventory,Completeness,Missing values: Qty on hand,0,Missing values preserved and documented.
+Inventory,Completeness,Missing values: Stocks Selling Amount,0,Missing values preserved and documented.
+Inventory,Completeness,Missing values: Cost of Stocks,0,Missing values preserved and documented.
+Inventory,Completeness,Missing values: Stock Unit Selling Price,0,Missing values preserved and documented.
+Inventory,Completeness,Missing values: Stock Unit Cost Price,0,Missing values preserved and documented.
+Inventory,Consistency,Leading/trailing whitespace in text fields,0,Text fields checked for accidental surrounding whitespace.
+Inventory,Validity,Invalid Start Date values,0,Start dates must be valid calendar dates.
+Inventory,Validity,Invalid End Date values,0,End dates must be valid or use the documented 9999 sentinel.
+Inventory,Validity,End Date earlier than Start Date,0,Inventory validity periods must not end before they start.
+Inventory,Validity,Numeric conversion: Qty on hand,0,Values must be interpretable as numeric.
+Inventory,Validity,Numeric conversion: Stocks Selling Amount,0,Values must be interpretable as numeric.
+Inventory,Validity,Numeric conversion: Cost of Stocks,0,Values must be interpretable as numeric.
+Inventory,Validity,Numeric conversion: Stock Unit Selling Price,0,Values must be interpretable as numeric.
+Inventory,Validity,Numeric conversion: Stock Unit Cost Price,0,Values must be interpretable as numeric.
+Inventory,Validity,Negative stock quantities,1380,Preserved and flagged for investigation.
+Inventory,Completeness,Zero stock quantities,13869,"Zero is a recorded quantity, not a missing value."
+Inventory,Accuracy,Cost of Stocks formula mismatch above 0.01,8402,Compared recorded cost with quantity multiplied by unit cost.
+Inventory,Accuracy,Zero quantity with non-zero recorded cost,8402,Flagged for investigation; recorded values preserved.
+Inventory,Timeliness,Inventory reporting cutoff,0,Active inventory will be assessed at 2026-04-24.

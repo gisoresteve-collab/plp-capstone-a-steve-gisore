@@ -1,0 +1,11 @@
+Dataset,Action,Affected_Records,Treatment,Reason
+Sales,Exact duplicate check,0,No rows removed by this check.,Rows are preserved unless a duplicate is confirmed and a removal rule is justified.
+Sales,Text whitespace standardisation,0,Removed leading and trailing whitespace where present.,Prevents inconsistent text values caused by accidental spaces.
+Sales,Transaction date standardisation,125751,Converted valid dates to YYYY-MM-DD format.,Provides a consistent date representation.
+Sales,Return-value treatment,7491,"Preserved negative quantities, sales and COGS on returns.",Negative values are part of the dataset's return accounting.
+Sales,Missing return reasons,125751,Preserved as missing; no imputation.,"The source contains no populated reason values, so inventing reasons would be misleading."
+Inventory,Exact duplicate check,0,No rows removed by this check.,Rows are preserved unless a duplicate is confirmed and a removal rule is justified.
+Inventory,Text whitespace standardisation,0,Removed leading and trailing whitespace where present.,Prevents inconsistent text values caused by accidental spaces.
+Inventory,Date standardisation,284755,Standardised dates; preserved 9999-12-31 and added Is_Open_Ended indicator.,The sentinel represents open-ended inventory records.
+Inventory,Unusual quantity treatment,15249,Preserved zero and negative quantities.,These values may carry operational meaning and should not be silently deleted.
+Inventory,Inventory cost validation,8402,No cost values overwritten; formula discrepancies retained for review.,The cause of the discrepancies has not been established.

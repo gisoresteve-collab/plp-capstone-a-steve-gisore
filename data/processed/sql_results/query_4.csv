@@ -1,0 +1,3 @@
+Record_Type,Sales_Records,Recorded_Transactions,Net_Quantity,Net_Sales,Net_COGS,Missing_Return_Reasons
+Non-return,118260,123593,124542.0,11215681.26,6255526.82,118260
+Return,7491,7527,-7547.0,-733571.01,-407775.72,7491
