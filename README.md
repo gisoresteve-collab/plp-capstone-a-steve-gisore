@@ -137,3 +137,7 @@ Consequently, the results should guide further investigation and operational rev
 ## Conclusion
 
 The project demonstrates how related sales and inventory datasets can be prepared, analysed and communicated using Python, SQL, Excel and Power BI. It highlights important sales patterns and data-quality issues that management should investigate before making stock-management and performance decisions.
+## Project Presentation
+
+- Slides: reports/presentation/Capstone_6A_10_Minute_Presentation.pptx
+- Recording: https://fathom.video/share/cfwT5wWug9YyUQxoCyDG-ANnyxyS_xua
