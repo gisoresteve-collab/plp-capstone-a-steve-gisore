@@ -5,7 +5,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parent.parent
 
 DB = ROOT / "data" / "processed" / "retail_analysis.db"
-SQL_FILE = ROOT / "sql" / "analysis_queries.sql"
+SQL_FILE = ROOT / "sql" / "queries.sql"
 OUTPUT_DIR = ROOT / "data" / "processed" / "sql_results"
 
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
